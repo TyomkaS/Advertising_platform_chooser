@@ -1,0 +1,15 @@
+Российская Федерация:/ru
+Свердловская область:/ru/svrd
+Екатеринбург:/ru/svrd/ekb
+Ревда:/ru/svrd/revda
+Первоуральск:/ru/svrd/pervik
+Пермская область:/ru/permobl
+Челябинская область:/ru/chelobl
+Москва:/ru/msk
+Нижегородская область:/ru/nino
+Нижний Новгород:/ru/nino/nn
+Кстово:/ru/nino/kst
+Дзержинск:/ru/nino/dzh
+Первомайск:/ru/svrd/pervik
+Первосранск@:/ru/svrd/persik
+Первоуральск:/ru/svrd/pervik

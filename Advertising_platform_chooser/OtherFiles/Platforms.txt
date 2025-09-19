@@ -1,0 +1,14 @@
+Яндекс.Директ:/ru
+Ревдинский рабочий:/ru/svrd/revda,/ru/svrd/pervik
+Газета уральских москвичей:/ru/msk,/ru/permobl,/ru/chelobl
+Крутая реклама:/ru/svrd
+Нижегородский рабочий:/ru/nino
+Нижегородец:/ru/nino/nn,/ru/nino/kst
+Кстово сегодня:/ru/nino/kst
+Химик:/ru/nino/dzh
+Дзержинский портал объявлений:/ru/nino/dzh
+Волга:/ru/nino,ru/yarobl,ru/ivanobl
+The times:/uk
+Washington post:/usa
+ToD@y:/usa
+London news:/uk//lnd

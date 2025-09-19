@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Локации";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@model Advertising_platform_chooser.Models.Location
+
+<h2>@ViewBag.Title</h2>
+
+
+@using (Html.BeginForm("Location", "Home", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <div class="jumbotron">
+        <div>
+            <input type="file" name="fileUpload" class="btn btn-primary btn-group-lg" />
+        </div>
+        <br />
+        <div>
+            <button type="submit" class="btn btn-primary btn-md">Загрузить</button>
+        </div>
+        <p>@ViewBag.Message</p>
+    </div>
+}
+
+<hr />
+<h3>Доступные локации</h3>
+
+@Html.Partial("LoadLocationList", @Model)

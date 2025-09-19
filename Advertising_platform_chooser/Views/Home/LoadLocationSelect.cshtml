@@ -1,0 +1,17 @@
+﻿@model Advertising_platform_chooser.Models.Location
+
+@if (Model.GetChildrenCount() > 0)
+{
+    <optgroup label="@Model.Name">
+    <option style="color:red; font-weight:bold" value="@Model.Name">@Model.Name</option>
+        @for (int i = 0; i < Model.GetChildrenCount(); i++)
+        {
+            Advertising_platform_chooser.Models.Location temp = Model.GetChildByIndex(i);
+            @Html.Partial("LoadLocationSelect", temp)
+        }
+    </optgroup>
+}
+else
+{
+    <option value="@Model.Name">@Model.Name</option>
+}

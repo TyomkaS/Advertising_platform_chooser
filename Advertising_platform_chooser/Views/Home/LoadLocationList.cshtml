@@ -1,0 +1,38 @@
+﻿@model Advertising_platform_chooser.Models.Location
+
+@if (Model.GetParent() != null)
+{
+
+    if (Model.GetChildrenCount() > 0)
+    {
+        <li>
+            <ul>
+                <p>@Model.Name</p>
+                @for (int i = 0; i < Model.GetChildrenCount(); i++)
+                {
+                    Advertising_platform_chooser.Models.Location temp = Model.GetChildByIndex(i);
+                    @Html.Partial("LoadLocationList", temp)
+                }
+            </ul>
+        </li>
+    }
+    else
+    {<li><p>@Model.Name</p></li>}
+
+}
+else
+{
+if (Model.GetChildrenCount() > 0)
+{
+    <ul>
+        <p>@Model.Name</p>
+        @for (int i = 0; i < Model.GetChildrenCount(); i++)
+        {
+            Advertising_platform_chooser.Models.Location temp = Model.GetChildByIndex(i);
+            @Html.Partial("LoadLocationList", temp)
+        }
+    </ul>
+}
+else
+{<p>@Model.Name</p>}
+}

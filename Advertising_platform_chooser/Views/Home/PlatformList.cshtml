@@ -1,0 +1,39 @@
+﻿@model Advertising_platform_chooser.Models.DataBank
+
+<p>Список достпуных площадок</p>
+
+@if (Model.platforms != null)
+{
+    <ul>
+        @for (int i = 0; i < Model.platforms.Count; i++)
+        {
+            <li>
+                @Model.platforms[i].Name
+                <div>
+                    @if (@Model.platforms[i].GetLocationCount()>0)
+                    {
+                        <p>Регион действия</p>
+                        <ul>
+
+                            @for (int j = 0; j < @Model.platforms[i].GetLocationCount(); j++)
+                            {
+                                Advertising_platform_chooser.Models.Location temp = Model.location.GetLocationByPath(@Model.platforms[i].GetLocationByIndex(j));
+                                if (temp != null)
+                                {
+                                    <li>@temp.GetFullName();</li>
+                                }
+                                else
+                                {
+                                    <li>Регион действия не известен</li>
+                                }
+
+                            }
+                        </ul>
+                    }
+
+                </div>
+                <br />
+        </li>
+    }
+    </ul>
+}

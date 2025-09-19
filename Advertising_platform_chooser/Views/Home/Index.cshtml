@@ -1,0 +1,56 @@
+﻿@model Advertising_platform_chooser.Models.DataBank
+
+@{
+    ViewBag.Title = "Home Page";
+}
+
+<div class="jumbotron">
+    <div class="cont">
+        <div class="selector">
+            <h4>Выберите локацию</h4>
+            @using (Html.BeginForm("Index", "Home", FormMethod.Post, new { enctype = "multipart/form-data" }))
+            {
+                <select name="selectedValue" size="15">
+                    @Html.Partial("LoadLocationSelect", @Model.location)
+                </select>
+                <br />
+                <button type="submit" class="btn btn-primary btn-md">Подобрать</button>
+            }
+
+        </div>
+
+        <div class="answer">
+            @if (Model.choosenLocation == null)
+            {
+                <h4>Локация не выбрана</h4>
+            }
+            else
+            {
+
+                if (Model.choosenPlatforms != null)
+                {
+                    <h4>Для локации <strong>@Model.choosenLocation</strong> подойдут следующие площадки:</h4>
+                    <ul>
+                        @for (int i = 0; i < Model.choosenPlatforms.Count; i++)
+                        {
+                            <li>@Model.choosenPlatforms[i].Name</li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <h4>Для локации <strong>@Model.choosenLocation</strong> подходящие площадки не наидены:</h4>
+                }
+            }
+            <div style="background-color:white;">
+
+            </div>
+        </div>
+    </div>
+    
+
+</div>
+
+
+
+
